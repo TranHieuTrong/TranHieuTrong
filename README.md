@@ -166,57 +166,6 @@ Mình là **Trần Hiếu Trọng (HChong)** — Full-Stack Web Developer &amp; 
 
 ---
 
-### Giới Thiệu (Tiếng Việt)
-
-Mình là **Trần Hiếu Trọng (HChong)** — Full-Stack Web Developer &amp; Product Builder tại TP. Hồ Chí Minh (`UTC+7`), chuyên xây dựng website, ứng dụng desktop và công cụ tự động hóa quy trình từ ý tưởng đến vận hành thực tế.
-
-- **Web &amp; Frontend:** Phát triển giao diện hiện đại, tối ưu đa thiết bị với **Next.js, React, TypeScript, Tailwind CSS** (Flexbox / CSS Grid).
-- **Desktop, Backend &amp; Tự động hóa:** Xây dựng phần mềm Electron, backend Node.js/Python, hệ thống định tuyến proxy, tích hợp REST API bên thứ ba và webhook ngân hàng tự động.
-- **Sản phẩm thực tế:** Toàn bộ dự án bên dưới đều đang chạy production — xem đầy đủ tại **[hiuchong.com](https://hiuchong.com/)**.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://hiuchong.com/" target="_blank" rel="noopener noreferrer">HChong Portfolio &amp; Web Tools</a></h4>
-      <p>Trang portfolio cá nhân tổng hợp các sản phẩm web đã triển khai và bộ công cụ tiện ích trực tuyến.</p>
-      <p><a href="https://hiuchong.com/" target="_blank" rel="noopener noreferrer">Truy cập &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://hiuchong.com/web-tools" target="_blank" rel="noopener noreferrer">Web Tools &rarr;</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://foto.hiuchong.com/" target="_blank" rel="noopener noreferrer">HChong Foto — Nhiếp Ảnh &amp; Đặt Lịch</a></h4>
-      <p>Nền tảng trưng bày bộ ảnh nghệ thuật (chân dung, kỷ yếu, thương mại) kết hợp quy trình đặt lịch chụp trực tuyến tối ưu trên di động.</p>
-      <p><a href="https://foto.hiuchong.com/" target="_blank" rel="noopener noreferrer">Xem trang &rarr;</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://zeplaobb.hiuchong.com/" target="_blank" rel="noopener noreferrer">Zalo Chat Bubble — Đa Tài Khoản Windows</a></h4>
-      <p>Ứng dụng Windows 10/11 mở nhiều tài khoản Zalo trên một cửa sổ dạng tab, bong bóng chat nổi (<code>Alt + Z</code>), gắn proxy riêng từng tài khoản và sao lưu phiên đăng nhập.</p>
-      <p><a href="https://zeplaobb.hiuchong.com/" target="_blank" rel="noopener noreferrer">Xem chi tiết &rarr;</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://hiuchong.cloud/" target="_blank" rel="noopener noreferrer">HCJ2ME Cloud — Thuê Tab Game Đám Mây</a></h4>
-      <p>Chạy game 2D J2ME trực tiếp trên trình duyệt không cần tải về, hỗ trợ proxy riêng từng tab, kích hoạt key khóa IP/máy và nạp tiền ngân hàng tự động 5–10s.</p>
-      <p><a href="https://hiuchong.cloud/" target="_blank" rel="noopener noreferrer">Mở nền tảng &rarr;</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://tikyou.hiuchong.com/" target="_blank" rel="noopener noreferrer">TikYou — Tải TikTok Không Logo</a></h4>
-      <p>Công cụ tải video TikTok Full HD không watermark, tải trọn bộ album ảnh slide JPG và tách âm thanh MP3 320kbps.</p>
-      <p><a href="https://tikyou.hiuchong.com/" target="_blank" rel="noopener noreferrer">Dùng ngay &rarr;</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://tienichvn.hiuchong.com/" target="_blank" rel="noopener noreferrer">TienIchVN 4.0 — Nền Tảng Đa Tiện Ích</a></h4>
-      <p>Bộ công cụ trực tuyến tích hợp tạo mã VietQR Napas 247, theo dõi giá Vàng SJC / Crypto / Ngoại tệ, Lịch Âm Dương và xử lý tài liệu văn phòng.</p>
-      <p><a href="https://tienichvn.hiuchong.com/" target="_blank" rel="noopener noreferrer">Mở tiện ích &rarr;</a></p>
-    </td>
-  </tr>
-</table>
-
-<sub>Sẵn sàng hợp tác các dự án Remote / Freelance Web App, Automation và tích hợp API &middot; Liên hệ: <a href="mailto:tranhieutrong204@gmail.com" target="_blank" rel="noopener noreferrer">tranhieutrong204@gmail.com</a></sub>
-
----
-
 <div align="center">
   <sub>Available for Remote Full-Time &amp; Freelance Engineering &middot; <a href="https://hiuchong.com/" target="_blank" rel="noopener noreferrer">hiuchong.com</a> &middot; <a href="mailto:tranhieutrong204@gmail.com" target="_blank" rel="noopener noreferrer">tranhieutrong204@gmail.com</a></sub>
 </div>
