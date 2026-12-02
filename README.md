@@ -114,9 +114,17 @@ I'm **Tran Hieu Trong (HChong)** — a Full-Stack Web Developer &amp; Product Bu
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=TranHieuTrong&bg_color=161B22&color=E2E8F0&line=38BDF8&point=38BDF8&area=true&area_color=0284C7&title_color=38BDF8&border_color=30363D&days=60&custom_title=Contribution%20Activity" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=TranHieuTrong&bg_color=F8FAFC&color=0F172A&line=0284C7&point=0284C7&area=true&area_color=BAE6FD&title_color=0284C7&border_color=E2E8F0&days=60&custom_title=Contribution%20Activity" />
-  <img width="100%" alt="TranHieuTrong Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=TranHieuTrong&bg_color=161B22&color=E2E8F0&line=38BDF8&point=38BDF8&area=true&area_color=0284C7&title_color=38BDF8&border_color=30363D&days=60&custom_title=Contribution%20Activity" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TranHieuTrong/TranHieuTrong/main/profile-3d-contrib/profile-night-view.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TranHieuTrong/TranHieuTrong/main/profile-3d-contrib/profile-green.svg" />
+  <img width="100%" alt="TranHieuTrong 3D Contribution Graph" src="https://raw.githubusercontent.com/TranHieuTrong/TranHieuTrong/main/profile-3d-contrib/profile-night-view.svg" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TranHieuTrong/TranHieuTrong/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TranHieuTrong/TranHieuTrong/output/github-snake.svg" />
+  <img width="100%" alt="TranHieuTrong Contribution Snake" src="https://raw.githubusercontent.com/TranHieuTrong/TranHieuTrong/output/github-snake-dark.svg" />
 </picture>
 
 </div>
