@@ -101,9 +101,9 @@ I'm **Tran Hieu Trong (HChong)** — a Full-Stack Web Developer &amp; Product Bu
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=TranHieuTrong&show_icons=true&bg_color=161B22&border_color=30363D&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=TranHieuTrong&show_icons=true&bg_color=F8FAFC&border_color=E2E8F0&title_color=0284C7&icon_color=0284C7&text_color=0F172A" />
-  <img height="165" alt="TranHieuTrong GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=TranHieuTrong&show_icons=true&bg_color=161B22&border_color=30363D&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=TranHieuTrong&show_icons=true&count_private=true&include_all_commits=true&bg_color=161B22&border_color=30363D&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=TranHieuTrong&show_icons=true&count_private=true&include_all_commits=true&bg_color=F8FAFC&border_color=E2E8F0&title_color=0284C7&icon_color=0284C7&text_color=0F172A" />
+  <img height="165" alt="TranHieuTrong GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=TranHieuTrong&show_icons=true&count_private=true&include_all_commits=true&bg_color=161B22&border_color=30363D&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=TranHieuTrong&layout=compact&bg_color=161B22&border_color=30363D&title_color=38BDF8&text_color=E2E8F0" />
@@ -111,7 +111,18 @@ I'm **Tran Hieu Trong (HChong)** — a Full-Stack Web Developer &amp; Product Bu
   <img height="165" alt="TranHieuTrong Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=TranHieuTrong&layout=compact&bg_color=161B22&border_color=30363D&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" />
 </picture>
 
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=TranHieuTrong&bg_color=161B22&color=E2E8F0&line=38BDF8&point=38BDF8&area=true&area_color=0284C7&title_color=38BDF8&border_color=30363D&days=60&custom_title=Contribution%20Activity" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=TranHieuTrong&bg_color=F8FAFC&color=0F172A&line=0284C7&point=0284C7&area=true&area_color=BAE6FD&title_color=0284C7&border_color=E2E8F0&days=60&custom_title=Contribution%20Activity" />
+  <img width="100%" alt="TranHieuTrong Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=TranHieuTrong&bg_color=161B22&color=E2E8F0&line=38BDF8&point=38BDF8&area=true&area_color=0284C7&title_color=38BDF8&border_color=30363D&days=60&custom_title=Contribution%20Activity" />
+</picture>
+
 </div>
+
+> [!NOTE]
+> **Private & Commercial Work:** Most of my production codebases, client projects, and proprietary automation systems are hosted in **private repositories** (under client NDA / commercial licensing — reflected in my GitHub contribution graph). Live demos, architecture walkthroughs, and source code reviews are available directly during technical interviews or private discussions.
 
 ---
 
@@ -161,6 +172,9 @@ Mình là **Trần Hiếu Trọng (HChong)** — Full-Stack Web Developer &amp; 
     </td>
   </tr>
 </table>
+
+> [!NOTE]
+> **Dự án Private & Mã nguồn thương mại:** Phần lớn sản phẩm thương mại và dự án khách hàng được lưu ở chế độ **Private** để bảo mật mã nguồn / NDA (thể hiện qua biểu đồ contribution trên GitHub). Mình luôn sẵn sàng trình bày kiến trúc, demo trực tiếp và review source code trong buổi phỏng vấn hoặc trao đổi 1-1.
 
 <sub>Sẵn sàng hợp tác các dự án Remote / Freelance Web App, Automation và tích hợp API &middot; Liên hệ: <a href="mailto:tranhieutrong204@gmail.com" target="_blank" rel="noopener noreferrer">tranhieutrong204@gmail.com</a></sub>
 
